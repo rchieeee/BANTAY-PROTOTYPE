@@ -1,0 +1,15 @@
+filename: bantay-ac990-firebase-adminsdk-fbsvc-2c3aa119f2.json
+
+{
+  "type": "service_account",
+  "project_id": "bantay-ac990",
+  "private_key_id": "2c3aa119f203eac98fb627c8787392b04cb9130b",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCj1jifP6ekn1K8\n5vQ6xGhpxb3/P1tHaa/S1Q4rK8KGd6sMppzxXKVzQkYwLyS2nKL4NhNu4/+Z9rxp\n3ZO9K5ctcwgYUUAKCqX8qzHv5L17NnXP5FQIjAiKP8jbfhirjoTHCXTzEsn7Y+hY\ntJCbrdqppusJ3hcwsyic6RzeSBbU2UTaYC4/xj5WouZ0jJ5Uk166SmneXAPGlDBV\nQuDSP128K6x5gIIYTj+yTlX+Gy+xj2L0NqxT2Nk7iRnSCNKtNYs/TYE7AeYhmcKn\n8MTH2hHvYfLBrMQ0dUTGXX9jqLWS38I0fbwBNXCBs7d0aWlAxqypfqr/7eKwtobm\nxf2N8FkvAgMBAAECggEACA0tIpPzJ6TV+pP5BaUevBZflEDA7VBoarQiUNHP0S7m\nJSZQL4/0TsByu/rdH+vjs5ub6eB8VuZbjQvtrw3w2ho9ZObwfqEJiWvz9Zk1DKFf\nbQEiD63eD5LVF20dEw7bP8xoE55lQ0++HK0TyQRkUUXZzO+kQRyIDuoDC3nZRJcS\ntWTlehMfdn+rgKIZRWRasgMvIPMn/MjRcHrx70YOXAOgN4dJSc45na9SKOHfmfA/\nDhM2bMp4ye4ByQKs0VJ+bYsUZ+lpH43MSmO1sHBnAFcg7ue7VqHd8iCq/XGIg3lg\nchWqoEWx+mZJMSOCo3ynawYwtfK3wQM39J+l+0aIAQKBgQDP7fxODPivSw0jvK8B\nfCKhrhETWYIufov4xSa1YtMNf0crVF6aU4lWJQWsimY6vW8uUokdLTm0hyjXHHcE\n7BTISFiiwrL+mvvTMmAkWH6Nf73KWXBtjol5lX0Dchyf2gAonrb2mQyrx60yVRfa\nFJs/dMkjiTVX3CBp/UHyCWzBLwKBgQDJtqpPexx6LbKdJylg05LnCOk6l8cWYIVv\n5xGa1Ujwig8AyXoiHqyu7iiBoRtFtdQ3uMuGfJPv/1blXh9Vfhi+1BXiLsAvT/Pt\ndQpSOZoV2h458GXPin12D+GYdk9/CEfR96mLF84qoL5vW278mdQwxEB7xrqh809R\nRCEby1/oAQKBgHmHzv1LpZrHUhG+OcezZ4Z6d+6IVYeZXXR0vxArh9IOv2k68eRf\nyRi5oNxdNC1HBZHcmdmc0mqKyTsZnxMYbXk2l9/hzr7zlRa3DeyQcL+Bl0uLBSRz\nuDSBREVcUBC6WXdkdOojQH2ywq91fvBvNOJc/ycvDiehOKzaYs315kPvAoGAUoYE\nz1eSovmnJVwsNYzZgOPIZ0xJCwKaFNn3/dxcZuxUjwHeka7y/u44bDA5NB/bnqBf\nw7mb3IgeSOBk+VkJTqj9+vcdcT3IkdFcU591RpNh4lpTjMEf6vk8Vl+wzkvY9jHY\njytCEXaJ8oz5ryZQBVOE/h6jpDYisSCqWvCtYAECgYA5H/qkr6X239DVXmFp4tfc\n3JERVrG2K9MtsiApPk2QyOjr4XuVX+OZ7ci9zgkj960mMWGqSXVjV5DlATcRLx6v\n9O60KtpV2FIS3y/gEs/YyzqmSdaJFMES2gtzB821BX2O/ctXpGYvUTA9xwIZWU1H\nAnv13GXmQaedntof5CJ5eQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@bantay-ac990.iam.gserviceaccount.com",
+  "client_id": "112666896925878326108",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40bantay-ac990.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
